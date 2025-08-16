@@ -1,0 +1,38 @@
+.title{
+    font-size: 52px;
+    animation: pointdown 1000ms infinite alternate-reverse;
+}
+.paragraph{
+    font-size: 24px;
+}
+
+/* Large Smart Phone */
+ @media(max-width: 685px){
+        .title{
+            font-size: 48px;
+        }
+
+        .paragraph{
+            font-size: 18px;
+        }
+ }
+
+/* Small Smrt phone */
+@media(max-width: 480px){
+    .title{
+        font-size: 32px;
+    }
+    .paragraph{
+        font-size: 16px;
+    }
+}
+
+
+@keyframes pointdown{
+    0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(16px);
+    }
+}
